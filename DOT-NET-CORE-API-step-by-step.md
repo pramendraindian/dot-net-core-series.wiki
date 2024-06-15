@@ -6,4 +6,6 @@ Welcome to the dot-net-core-series!!
     <PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="8.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.6" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.6" />
+## Database
+![DB Structure](https://github.com/pramendraindian/dot-net-core-series/blob/main/01-DOT-CORE-Basics/DOT-NET-CORE-BASICS/DOT-NET-CORE-BASICS/assets/EFDB.png)
 ![.Net Core Configurations](https://github.com/pramendraindian/dot-net-core-series/blob/main/01-DOT-CORE-Basics/DOT-NET-CORE-BASICS/DOT-NET-CORE-BASICS/assets/.NETCORE.png)
