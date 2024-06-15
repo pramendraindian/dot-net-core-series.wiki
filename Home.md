@@ -1,2 +1,4 @@
 Welcome to the dot-net-core-series wiki!
-![](https://github.com/pramendraindian/dot-net-core-series/wiki/DOT-NET-CORE-APIs)
+
+
+![.Net Core Configurations](https://github.com/pramendraindian/dot-net-core-series/blob/main/01-DOT-CORE-Basics/DOT-NET-CORE-BASICS/DOT-NET-CORE-BASICS/assets/.NETCORE.png)
