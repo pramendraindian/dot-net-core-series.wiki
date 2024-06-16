@@ -1,4 +1,4 @@
-# JWT Authentication Configuraions
+# JWT Authentication Configurations
 ## Dependencies
   Microsoft.AspNetCore.Authentication.JwtBearer Version="8.0.6"
 
