@@ -5,9 +5,6 @@
 ![](https://github.com/pramendraindian/dot-net-core-series/blob/main/assets/JWTAuthenticationCore.png)
 
 ## Program.cs
-using Microsoft.AspNetCore.Authentication.JwtBearer;
-var builder = WebApplication.CreateBuilder(args);
-// Add services to the container.
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
            .AddJwtBearer(options =>
            {
@@ -32,7 +29,3 @@ builder.Services.AddAuthorization(config =>
     config.AddPolicy(Policies.Admin, Policies.AdminPolicy());
     config.AddPolicy(Policies.User, Policies.UserPolicy());
 });
-
-
-app.UseAuthentication();
-app.UseAuthorization();
