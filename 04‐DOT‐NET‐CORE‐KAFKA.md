@@ -5,10 +5,10 @@ https://www.youtube.com/watch?v=aKDWWICgfA0
 
 **Step -1 Start Zoo Keeper**
 Navigate to folder windows then run below command
-E:\kafka\bin\windows>.\zookeeper-server-start.bat C:\kafka_2.13-3.7.0\config\zookeeper.properties
+E:\kafka\bin\windows>.\zookeeper-server-start.bat E:\kafka\config\zookeeper.properties
 
 **Step -2 Start Kafka Server**
-E:\kafka\bin\windows>.\kafka-server-start.bat C:\kafka_2.13-3.7.0\config\server.properties
+E:\kafka\bin\windows>.\kafka-server-start.bat E:\kafka\config\server.properties
 
 **Step -3 Create New Kafka Topic**
 
