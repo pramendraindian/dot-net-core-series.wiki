@@ -29,6 +29,6 @@ E:\kafka\bin\windows>.\kafka-console-consumer.bat --topic product-topic --from-b
 4
 5
 
-Step -6 Find the consumer group names
+**Step -6 Find the consumer group names**
 E:\kafka\bin\windows>.\kafka-consumer-groups.bat --all-topics --bootstrap-server localhost:9092 --list
 console-consumer-55346
