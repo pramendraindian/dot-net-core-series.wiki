@@ -2,6 +2,7 @@
 
 Instllation Guide
 https://www.youtube.com/watch?v=aKDWWICgfA0
+https://kafka.apache.org/quickstart
 
 **Step -1 Start Zoo Keeper**
 Navigate to folder windows then run below command
