@@ -1,4 +1,4 @@
-# Apache Kafka Installation
+# Apache Kafka Installation - Commands
 
 Instllation Guide
 https://www.youtube.com/watch?v=aKDWWICgfA0
